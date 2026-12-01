@@ -5,6 +5,8 @@ Named Binary Tag (NBT) is a data format designed to store hierarchical structure
 
 ## Example Usage
 
+To be able to include this library in your Odin project, just copy paste the nbt folder in to the same folder your source file is in and add the line `import "nbt"` to the top.
+
 ### **Reading Nbt Files**
 
 ```odin
